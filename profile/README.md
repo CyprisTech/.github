@@ -7,7 +7,7 @@ We build and run OpenStack clouds and the services on top of them. This organiza
 | Project | What it does | Status |
 |---|---|---|
 | [terraform-openstack-tenant](https://github.com/CyprisTech/terraform-openstack-tenant) | OpenTofu and Terraform modules that describe an OpenStack tenant in one declarative model, without admin rights | [![release](https://img.shields.io/github/v/release/CyprisTech/terraform-openstack-tenant)](https://github.com/CyprisTech/terraform-openstack-tenant/releases) [![registry](https://img.shields.io/badge/registry-CyprisTech%2Ftenant%2Fopenstack-844fba)](https://registry.terraform.io/modules/CyprisTech/tenant/openstack/latest) |
-| [openstack-multitenant-reference](https://github.com/CyprisTech/openstack-multitenant-reference) | A reference architecture for several tenants sharing one OpenStack cloud: shared network planes, a single SNI passthrough entry point, monitoring through floating IPs and DNS, and tenant isolation proven by an executable reachability matrix | [![release](https://img.shields.io/github/v/release/CyprisTech/openstack-multitenant-reference)](https://github.com/CyprisTech/openstack-multitenant-reference/releases) |
+| [openstack-multitenant-reference](https://github.com/CyprisTech/openstack-multitenant-reference) | A landing zone for OpenStack: projects by role, shared network planes built with a member role or provided by the operator, an SNI passthrough entry point publishing domains without downtime, push observability, and tenant isolation proven by an executable test | [![release](https://img.shields.io/github/v/release/CyprisTech/openstack-multitenant-reference)](https://github.com/CyprisTech/openstack-multitenant-reference/releases) |
 
 ### How we work
 
